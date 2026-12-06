@@ -10,7 +10,7 @@ indexes external packages; it does not vendor skill source trees.
 | `apm.yml` | Authoritative marketplace catalog (`marketplace.packages`) |
 | `.claude-plugin/marketplace.json` | Generated consumer catalog; do not edit by hand |
 | `LICENSE` | Apache License 2.0 terms for this repository |
-| `.github/workflows/marketplace-ci.yml` | CI adapter: layout/schema validate → `apm pack` (apm-cli 0.35.0) → read-only and Git drift checks |
+| `.github/workflows/marketplace-ci.yml` | CI adapter: layout/schema validate → `apm pack` (apm-cli 0.39.4) → read-only and Git drift checks |
 | `README.md` | Consumer README: purpose, catalog pins, install/use |
 | `CONTRIBUTING.md` | Pin-update and PR procedure |
 | `CHANGELOG.md` | User-visible catalog history (`Unreleased` first) |
@@ -25,7 +25,7 @@ Pins are cloneable release tags (`v{version}`) for the latest verified stable
 GitHub release of each external package. Do not set `ref` to a raw commit SHA:
 Copilot and `git clone --branch` cannot fetch a SHA.
 
-After `apm pack` (apm-cli 0.35.0), generated `sha` is the peeled commit for
+After `apm pack` (apm-cli 0.39.4), generated `sha` is the peeled commit for
 the release tag. Do not hand-edit `.claude-plugin/marketplace.json`; the pack
 drift check regenerates it. Values in parentheses below are peeled commits
 (`tag^{}`) for provenance.
@@ -73,7 +73,7 @@ then re-pin here. Do not edit those repos from this marketplace worktree.
 ## Catalog change procedure
 
 1. Change only `marketplace.packages[]` in `apm.yml` (name, source, version, cloneable release-tag `ref`, description). Keep `version` aligned with the package manifest at the pinned release. `ref` must be a tag `git clone --branch` can fetch (Atlas pattern `v{version}`). Verify the tag peels to the expected commit before changing. Immutability is the generated `sha` in `.claude-plugin/marketplace.json`.
-2. With apm-cli 0.35.0 (same pin as CI), run
+2. With apm-cli 0.39.4 (same pin as CI), run
    `apm marketplace validate atlas`, `apm pack --strict-metadata
    --check-versions`, and `apm pack --check-clean --check-versions`.
    The last command is a read-only drift check; CI also checks Git drift.
