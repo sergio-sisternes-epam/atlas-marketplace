@@ -20,12 +20,12 @@
     {
       "name": "atlas",
       "description": "Atlas is a distributed Semantic Knowledge Network built with technologies LLMs already know: git and markdown, with a SCHEMA and a CLI that keep agents inside pre-defined, extensible domains.",
-      "version": "0.14.1",
+      "version": "0.14.2",
       "source": {
         "source": "github",
         "repo": "sergio-sisternes-epam/atlas",
-        "ref": "v0.14.1",
-        "sha": "35fd03bc06ba49c213f966500b8a220cd700f328",
+        "ref": "v0.14.2",
+        "sha": "768032b7c60cd1dc9329559e5307dc60d2b892d1",
         "tag_pattern": "v{version}"
       }
     },
