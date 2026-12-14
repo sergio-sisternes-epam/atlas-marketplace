@@ -31,7 +31,7 @@ Open pull requests with `.github/PULL_REQUEST_TEMPLATE.md`.
    pin fails to clone. Record the matching package name, source
    (`owner/repo`), and `version`. Verify the tag exists and peels to the
    expected commit, and that the package manifest at that commit declares
-   the same version, before updating the catalog. With apm-cli 0.35.0,
+   the same version, before updating the catalog. With apm-cli 0.39.4,
    generated `sha` is the peeled commit SHA. Do not edit that generated value
    by hand; the pack drift check regenerates `.claude-plugin/marketplace.json`.
    Include the source release URL, tag, and peeled commit SHA in the pull
@@ -42,7 +42,7 @@ Open pull requests with `.github/PULL_REQUEST_TEMPLATE.md`.
    refresh the marketplace index and update their dependency; publication
    does not update installed extensions.
 2. Do not edit `.claude-plugin/marketplace.json` by hand.
-3. Use apm-cli 0.35.0 (same pin as CI). Run
+3. Use apm-cli 0.39.4 (same pin as CI). Run
    `apm marketplace validate atlas`, then
    `apm pack --strict-metadata --check-versions` to generate the catalog, and
    `apm pack --check-clean --check-versions` to verify it without writing.
