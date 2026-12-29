@@ -13,12 +13,12 @@ it is **not** the source tree for the packages it lists.
 | --- | --- | --- | --- |
 | [`okf`](https://github.com/sergio-sisternes-epam/okf) | [sergio-sisternes-epam/okf](https://github.com/sergio-sisternes-epam/okf) | v0.2.1 | tag `v0.2.1` (SHA `5246f7b193b58a32ac8a15fc76aedf37c42b042c`) |
 | [`atlas`](https://github.com/sergio-sisternes-epam/atlas) | [sergio-sisternes-epam/atlas](https://github.com/sergio-sisternes-epam/atlas) | v0.15.0 | tag `v0.15.0` (SHA `080081875dc3a977d2dfc8d4bb829314132268c0`) |
-| [`discuss`](https://github.com/sergio-sisternes-epam/discuss) | [sergio-sisternes-epam/discuss](https://github.com/sergio-sisternes-epam/discuss) | v0.5.0 | tag `v0.5.0` (SHA `480fc5fc9f0b1c280cd2301dccbf76ff63ddbc4e`) |
+| [`discuss`](https://github.com/sergio-sisternes-epam/discuss) | [sergio-sisternes-epam/discuss](https://github.com/sergio-sisternes-epam/discuss) | v0.6.0 | tag `v0.6.0` (SHA `9c3400174177116df6344171f3eb5d1c3909e8de`) |
 | [`think`](https://github.com/sergio-sisternes-epam/think) | [sergio-sisternes-epam/think](https://github.com/sergio-sisternes-epam/think) | v0.1.0 | tag `v0.1.0` (SHA `874613a67018c74ee95f857416fb315d2f80b92b`) |
 | [`atlas-cartograph`](https://github.com/sergio-sisternes-epam/atlas-cartograph) | [sergio-sisternes-epam/atlas-cartograph](https://github.com/sergio-sisternes-epam/atlas-cartograph) | v0.4.3 | tag `v0.4.3` (SHA `4470256eca4379af8715773a80d6664843b524a2`) |
 | [`autogenesis`](https://github.com/sergio-sisternes-epam/autogenesis) | [sergio-sisternes-epam/autogenesis](https://github.com/sergio-sisternes-epam/autogenesis) | v0.9.1 | tag `v0.9.1` (SHA `24de97ffd88a0924096c3f3ab7a6a431f76ddb52`) |
-| [`atlas-tasks`](https://github.com/sergio-sisternes-epam/atlas-tasks) | [sergio-sisternes-epam/atlas-tasks](https://github.com/sergio-sisternes-epam/atlas-tasks) | v0.7.1 | tag `v0.7.1` (SHA `282c479df5299d80aead137f3934ca64d988fc20`) |
-| [`atlas-people`](https://github.com/sergio-sisternes-epam/atlas-people) | [sergio-sisternes-epam/atlas-people](https://github.com/sergio-sisternes-epam/atlas-people) | v0.1.3 | tag `v0.1.3` (SHA `c4e85ae8a21b4cef7358359c0e7859873d2bbe7e`) |
+| [`atlas-tasks`](https://github.com/sergio-sisternes-epam/atlas-tasks) | [sergio-sisternes-epam/atlas-tasks](https://github.com/sergio-sisternes-epam/atlas-tasks) | v0.7.2 | tag `v0.7.2` (SHA `a2f1d9f85977dbaa3e514693df22c3bf1559e702`) |
+| [`atlas-people`](https://github.com/sergio-sisternes-epam/atlas-people) | [sergio-sisternes-epam/atlas-people](https://github.com/sergio-sisternes-epam/atlas-people) | v0.1.5 | tag `v0.1.5` (SHA `02ca619f15f50593f38c10640e6b5031f18e412f`) |
 
 Pin column SHAs are peeled commits (`tag^{}`). APM 0.35.0 generates the same
 peeled commit SHA in each catalog entry; do not hand-edit generated `sha`
