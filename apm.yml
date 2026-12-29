@@ -34,13 +34,13 @@ marketplace:
     - name: atlas-cartograph
       description: "Cartograph is an Atlas knowledge-graph viewer for the GitHub Copilot App."
       source: sergio-sisternes-epam/atlas-cartograph
-      version: 0.4.3
-      ref: v0.4.3
+      version: 0.4.4
+      ref: v0.4.4
     - name: autogenesis
       description: "Autogenesis is an expanded discipline of danielmeppiel/genesis that uses Atlas as long-term memory for the skill, wherever it is used, pairs with skills such as discuss and think and incorporates minor new patterns and disciplines, such as Activation Cards, Modules, or a skill-native SOLID design lens."
       source: sergio-sisternes-epam/autogenesis
-      version: 0.9.1
-      ref: v0.9.1
+      version: 0.9.3
+      ref: v0.9.3
     - name: atlas-tasks
       description: "Distributed Atlas task discipline for agents that already use Atlas: per-Atlas task lists, colocated task bodies, and core Atlas task pages as pointers."
       source: sergio-sisternes-epam/atlas-tasks
