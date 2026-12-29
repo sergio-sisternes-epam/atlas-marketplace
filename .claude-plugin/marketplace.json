@@ -56,24 +56,24 @@
     {
       "name": "atlas-cartograph",
       "description": "Cartograph is an Atlas knowledge-graph viewer for the GitHub Copilot App.",
-      "version": "0.4.3",
+      "version": "0.4.4",
       "source": {
         "source": "github",
         "repo": "sergio-sisternes-epam/atlas-cartograph",
-        "ref": "v0.4.3",
-        "sha": "4470256eca4379af8715773a80d6664843b524a2",
+        "ref": "v0.4.4",
+        "sha": "95f612acae3900f95526f8d385414461ed5613d7",
         "tag_pattern": "v{version}"
       }
     },
     {
       "name": "autogenesis",
       "description": "Autogenesis is an expanded discipline of danielmeppiel/genesis that uses Atlas as long-term memory for the skill, wherever it is used, pairs with skills such as discuss and think and incorporates minor new patterns and disciplines, such as Activation Cards, Modules, or a skill-native SOLID design lens.",
-      "version": "0.9.1",
+      "version": "0.9.3",
       "source": {
         "source": "github",
         "repo": "sergio-sisternes-epam/autogenesis",
-        "ref": "v0.9.1",
-        "sha": "24de97ffd88a0924096c3f3ab7a6a431f76ddb52",
+        "ref": "v0.9.3",
+        "sha": "9eebe9189c880fc7f7b5a9ab4d8de59f4e213f38",
         "tag_pattern": "v{version}"
       }
     },
