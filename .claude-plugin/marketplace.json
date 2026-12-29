@@ -32,12 +32,12 @@
     {
       "name": "discuss",
       "description": "Run a discussion as a durable, agent-maintained Atlas graph. Fill the gaps in your thinking with this companion skill that explores the graph for you, finds where they are, and proposes solutions.",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "source": {
         "source": "github",
         "repo": "sergio-sisternes-epam/discuss",
-        "ref": "v0.5.0",
-        "sha": "480fc5fc9f0b1c280cd2301dccbf76ff63ddbc4e",
+        "ref": "v0.6.0",
+        "sha": "9c3400174177116df6344171f3eb5d1c3909e8de",
         "tag_pattern": "v{version}"
       }
     },
@@ -80,24 +80,24 @@
     {
       "name": "atlas-tasks",
       "description": "Distributed Atlas task discipline for agents that already use Atlas: per-Atlas task lists, colocated task bodies, and core Atlas task pages as pointers.",
-      "version": "0.7.1",
+      "version": "0.7.2",
       "source": {
         "source": "github",
         "repo": "sergio-sisternes-epam/atlas-tasks",
-        "ref": "v0.7.1",
-        "sha": "282c479df5299d80aead137f3934ca64d988fc20",
+        "ref": "v0.7.2",
+        "sha": "a2f1d9f85977dbaa3e514693df22c3bf1559e702",
         "tag_pattern": "v{version}"
       }
     },
     {
       "name": "atlas-people",
       "description": "Operator-owned people Atlas skill: query and remember people and typed relationships on a dedicated store, with a supervised one-shot Apple Notes import.",
-      "version": "0.1.3",
+      "version": "0.1.5",
       "source": {
         "source": "github",
         "repo": "sergio-sisternes-epam/atlas-people",
-        "ref": "v0.1.3",
-        "sha": "c4e85ae8a21b4cef7358359c0e7859873d2bbe7e",
+        "ref": "v0.1.5",
+        "sha": "02ca619f15f50593f38c10640e6b5031f18e412f",
         "tag_pattern": "v{version}"
       }
     }

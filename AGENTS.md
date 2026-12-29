@@ -32,12 +32,12 @@ drift check regenerates it. Values in parentheses below are peeled commits
 
 - `okf` → `sergio-sisternes-epam/okf` @ `v0.2.1` (`5246f7b193b58a32ac8a15fc76aedf37c42b042c`)
 - `atlas` → `sergio-sisternes-epam/atlas` @ `v0.15.0` (`080081875dc3a977d2dfc8d4bb829314132268c0`)
-- `discuss` → `sergio-sisternes-epam/discuss` @ `v0.5.0` (`480fc5fc9f0b1c280cd2301dccbf76ff63ddbc4e`)
+- `discuss` → `sergio-sisternes-epam/discuss` @ `v0.6.0` (`9c3400174177116df6344171f3eb5d1c3909e8de`)
 - `think` → `sergio-sisternes-epam/think` @ `v0.1.0` (`874613a67018c74ee95f857416fb315d2f80b92b`)
 - `atlas-cartograph` → `sergio-sisternes-epam/atlas-cartograph` @ `v0.4.3` (`4470256eca4379af8715773a80d6664843b524a2`)
 - `autogenesis` → `sergio-sisternes-epam/autogenesis` @ `v0.9.1` (`24de97ffd88a0924096c3f3ab7a6a431f76ddb52`)
-- `atlas-tasks` → `sergio-sisternes-epam/atlas-tasks` @ `v0.7.1` (`282c479df5299d80aead137f3934ca64d988fc20`)
-- `atlas-people` → `sergio-sisternes-epam/atlas-people` @ `v0.1.3` (`c4e85ae8a21b4cef7358359c0e7859873d2bbe7e`)
+- `atlas-tasks` → `sergio-sisternes-epam/atlas-tasks` @ `v0.7.2` (`a2f1d9f85977dbaa3e514693df22c3bf1559e702`)
+- `atlas-people` → `sergio-sisternes-epam/atlas-people` @ `v0.1.5` (`02ca619f15f50593f38c10640e6b5031f18e412f`)
 
 Never modify those upstream repositories from this marketplace.
 
@@ -47,11 +47,11 @@ and `memory-migrate`. On contract envelope 2.0 stores an overlay may carry one
 package-metadata extension slot, and `schema upgrade --to 2.0` checks installed
 overlays before applying. Visualise remains unimplemented. There is no dedicated
 sleep or consolidate command.
-Discuss v0.5.0 resolves `atlas` through this marketplace (`atlas@atlas`). It stores live discussion in the confirmed Atlas of the active project. `discuss-atlas` stays that package repository's own Atlas. It still ships runtime **help** and **getting-started** modules.
+Discuss v0.6.0 resolves `atlas` through this marketplace (`atlas@atlas`); its lockfile is aligned with Atlas v0.15.0. It stores live discussion in the confirmed Atlas of the active project. `discuss-atlas` stays that package repository's own Atlas. It still ships runtime **help** and **getting-started** modules. v0.6.0 adds a **checkpoint** path (a dated, exhaustive point-in-time index of every node in the discussion), split from the selective constellation, and files closed sets offered in a turn as forming options.
 Atlas-cartograph v0.4.3 resolves `atlas` through this marketplace (`atlas@atlas`). It ships Apache-2.0 LICENSE on the pinned tree and idle rotation speed control.
 Autogenesis v0.9.1 accepts exactly one valid `CONTRACT.json` or legacy `SCHEMA.json` subject store through the loaded Atlas validator; it rejects missing, ambiguous, unreadable, malformed, symlinked, or unsupported contracts without store edits. It requires Atlas v0.13.0 or later. Its `behavioural_contract` accepts `waza` or `deferred:<reason>`; the removed `specify` value is rejected without an alias.
-Atlas-tasks v0.7.1 requires an installed Atlas (Atlas 0.12.0 or later) and a target Atlas the user names; it does not declare `atlas@atlas` as an APM dependency. It mounts its overlay onto that Atlas with `atlas schema install <atlas-tasks-package>/contributions/atlas-tasks --root <atlas-root>` and then `atlas compile`. Since v0.6.2 the overlay carries only Atlas contract keys, so it installs on SCHEMA 1.0 and 2.0 stores. v0.7.0 writes a generated `index.md` in each task-list folder so Atlas compile's `index_md_present` stays green, and ships `scripts/list-folder-index.py` (dry run, idempotent) to backfill existing stores. v0.7.1 adds `copilot` to the package's supported targets, alongside agent-skills and cursor.
-Atlas-people v0.1.3 ships placeholders only and lets the operator choose any Atlas; install-config values are suggested defaults, not confirmation. Before a write, the operator must confirm the specific target and push remote for that run (`atlas_target: confirmed`); a changed target needs confirmation again. Visibility notes for shared, work/project, or public targets are advisory, but public or unknown-visibility targets also require a separate explicit public-visibility acknowledgement before the overlay mount and first write. It composes with an installed `atlas` plus an Atlas compile/commit/push helper and, for the one-shot import, an Apple Notes reader skill; it declares no APM dependencies, and those two helpers are not in this catalog.
+Atlas-tasks v0.7.1 requires an installed Atlas (Atlas 0.12.0 or later) and a target Atlas the user names; it does not declare `atlas@atlas` as an APM dependency. It mounts its overlay onto that Atlas with `atlas schema install <atlas-tasks-package>/contributions/atlas-tasks --root <atlas-root>` and then `atlas compile`. Since v0.6.2 the overlay carries only Atlas contract keys, so it installs on SCHEMA 1.0 and 2.0 stores. v0.7.0 writes a generated `index.md` in each task-list folder so Atlas compile's `index_md_present` stays green, and ships `scripts/list-folder-index.py` (dry run, idempotent) to backfill existing stores. v0.7.1 adds `copilot` to the package's supported targets, alongside agent-skills and cursor. v0.7.2 pins its CI Atlas smoke checkout to Atlas v0.15.0; no page, schema-key, or overlay change, so no reinstall is needed.
+Atlas-people v0.1.5 (tested with Atlas 0.13.0, 0.13.1, and 0.15.0; minimum Atlas 0.13.0) ships placeholders only and lets the operator choose any Atlas; install-config values are suggested defaults, not confirmation. Before a write, the operator must confirm the specific target and push remote for that run (`atlas_target: confirmed`); a changed target needs confirmation again. Visibility notes for shared, work/project, or public targets are advisory, but public or unknown-visibility targets also require a separate explicit public-visibility acknowledgement before the overlay mount and first write. It composes with an installed `atlas` plus an Atlas compile/commit/push helper and, for the one-shot import, an Apple Notes reader skill; it declares no APM dependencies, and those two helpers are not in this catalog.
 
 ## Published marketplace name
 
