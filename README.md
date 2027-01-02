@@ -19,6 +19,9 @@ it is **not** the source tree for the packages it lists.
 | [`autogenesis`](https://github.com/sergio-sisternes-epam/autogenesis) | [sergio-sisternes-epam/autogenesis](https://github.com/sergio-sisternes-epam/autogenesis) | v0.9.3 | tag `v0.9.3` (SHA `9eebe9189c880fc7f7b5a9ab4d8de59f4e213f38`) |
 | [`atlas-tasks`](https://github.com/sergio-sisternes-epam/atlas-tasks) | [sergio-sisternes-epam/atlas-tasks](https://github.com/sergio-sisternes-epam/atlas-tasks) | v0.7.2 | tag `v0.7.2` (SHA `a2f1d9f85977dbaa3e514693df22c3bf1559e702`) |
 | [`atlas-people`](https://github.com/sergio-sisternes-epam/atlas-people) | [sergio-sisternes-epam/atlas-people](https://github.com/sergio-sisternes-epam/atlas-people) | v0.1.5 | tag `v0.1.5` (SHA `02ca619f15f50593f38c10640e6b5031f18e412f`) |
+| [`docs-versioning`](https://github.com/sergio-sisternes-epam/docs-versioning) | [sergio-sisternes-epam/docs-versioning](https://github.com/sergio-sisternes-epam/docs-versioning) | v0.1.0 | tag `v0.1.0` (SHA `fb036bd29b914dd81c906470282181eb904eb746`) |
+
+`docs-versioning` is the first skill in the `docs-*` documentation strategy family.
 
 Pin column SHAs are peeled commits (`tag^{}`). APM 0.35.0 generates the same
 peeled commit SHA in each catalog entry; do not hand-edit generated `sha`
@@ -40,7 +43,7 @@ Without it, `apm marketplace add` defaults the local name to the GitHub repo
 
 Other packages: `okf@atlas`, `discuss@atlas`, `think@atlas`,
 `atlas-cartograph@atlas`, `autogenesis@atlas`, `atlas-tasks@atlas`,
-`atlas-people@atlas`.
+`atlas-people@atlas`, `docs-versioning@atlas`.
 
 ## Use
 

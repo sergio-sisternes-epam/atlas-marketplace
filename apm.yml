@@ -51,3 +51,8 @@ marketplace:
       source: sergio-sisternes-epam/atlas-people
       version: 0.1.5
       ref: v0.1.5
+    - name: docs-versioning
+      description: "Adopt, verify, and operate multi-version Astro/Starlight documentation on GitHub Pages."
+      source: sergio-sisternes-epam/docs-versioning
+      version: 0.1.0
+      ref: v0.1.0

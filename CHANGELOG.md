@@ -40,6 +40,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- `docs-versioning` catalog entry at v0.1.0 ([release](https://github.com/sergio-sisternes-epam/docs-versioning/releases/tag/v0.1.0), peeled commit `fb036bd29b914dd81c906470282181eb904eb746`). It is the first skill in the `docs-*` documentation strategy family and helps adopt, verify, and operate multi-version Astro/Starlight documentation on GitHub Pages. Use `docs-versioning@atlas`. Existing consumers must refresh the marketplace index and update their dependency; publication does not update installed extensions.
 - `atlas-tasks` catalog entry at v0.6.1 (`26c56a823d93d6eed762de8bafcf89f2a732ed08`): distributed Atlas task discipline (task lists, colocated task bodies, core `task` pages as pointers). Needs Atlas 0.12.0 or later; mount the overlay with `atlas schema install`. At v0.6.1 the overlay installs on SCHEMA 1.0 stores only. Install as `atlas-tasks@atlas`.
 - `atlas-people` catalog entry at v0.1.2 (`605ee9a7c20d3c68af37cb410ca43be67475574c`): people Atlas skill (query and remember people and typed relationships on an operator-supplied store; one-shot Apple Notes import). Composes with an installed `atlas`; declares no APM dependencies. Install as `atlas-people@atlas`.
 - GitHub issue and pull request templates for bugs, features, and contribution
