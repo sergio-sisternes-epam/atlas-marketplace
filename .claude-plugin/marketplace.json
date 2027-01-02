@@ -100,6 +100,18 @@
         "sha": "02ca619f15f50593f38c10640e6b5031f18e412f",
         "tag_pattern": "v{version}"
       }
+    },
+    {
+      "name": "docs-versioning",
+      "description": "Adopt, verify, and operate multi-version Astro/Starlight documentation on GitHub Pages.",
+      "version": "0.1.0",
+      "source": {
+        "source": "github",
+        "repo": "sergio-sisternes-epam/docs-versioning",
+        "ref": "v0.1.0",
+        "sha": "fb036bd29b914dd81c906470282181eb904eb746",
+        "tag_pattern": "v{version}"
+      }
     }
   ]
 }

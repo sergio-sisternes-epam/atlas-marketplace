@@ -38,6 +38,7 @@ drift check regenerates it. Values in parentheses below are peeled commits
 - `autogenesis` → `sergio-sisternes-epam/autogenesis` @ `v0.9.3` (`9eebe9189c880fc7f7b5a9ab4d8de59f4e213f38`)
 - `atlas-tasks` → `sergio-sisternes-epam/atlas-tasks` @ `v0.7.2` (`a2f1d9f85977dbaa3e514693df22c3bf1559e702`)
 - `atlas-people` → `sergio-sisternes-epam/atlas-people` @ `v0.1.5` (`02ca619f15f50593f38c10640e6b5031f18e412f`)
+- `docs-versioning` → `sergio-sisternes-epam/docs-versioning` @ `v0.1.0` (`fb036bd29b914dd81c906470282181eb904eb746`)
 
 Never modify those upstream repositories from this marketplace.
 
@@ -52,6 +53,10 @@ Atlas-cartograph v0.4.4 resolves `atlas` through this marketplace (`atlas@atlas`
 Autogenesis v0.9.3 accepts exactly one valid `CONTRACT.json` or legacy `SCHEMA.json` subject store through the loaded Atlas validator; it rejects missing, ambiguous, unreadable, malformed, symlinked, or unsupported contracts without store edits. It requires Atlas v0.13.0 or later. Its `behavioural_contract` accepts `waza` or `deferred:<reason>`; the removed `specify` value is rejected without an alias. v0.9.3 aligns its lockfile with Atlas v0.15.0 and Discuss v0.6.0, passes `--scope store` to the optional help enrichment recall so mesh recall stays on the validated root, and ships a `LICENSE` copy beside each module `SKILL.md`.
 Atlas-tasks v0.7.1 requires an installed Atlas (Atlas 0.12.0 or later) and a target Atlas the user names; it does not declare `atlas@atlas` as an APM dependency. It mounts its overlay onto that Atlas with `atlas schema install <atlas-tasks-package>/contributions/atlas-tasks --root <atlas-root>` and then `atlas compile`. Since v0.6.2 the overlay carries only Atlas contract keys, so it installs on SCHEMA 1.0 and 2.0 stores. v0.7.0 writes a generated `index.md` in each task-list folder so Atlas compile's `index_md_present` stays green, and ships `scripts/list-folder-index.py` (dry run, idempotent) to backfill existing stores. v0.7.1 adds `copilot` to the package's supported targets, alongside agent-skills and cursor. v0.7.2 pins its CI Atlas smoke checkout to Atlas v0.15.0; no page, schema-key, or overlay change, so no reinstall is needed.
 Atlas-people v0.1.5 (tested with Atlas 0.13.0, 0.13.1, and 0.15.0; minimum Atlas 0.13.0) ships placeholders only and lets the operator choose any Atlas; install-config values are suggested defaults, not confirmation. Before a write, the operator must confirm the specific target and push remote for that run (`atlas_target: confirmed`); a changed target needs confirmation again. Visibility notes for shared, work/project, or public targets are advisory, but public or unknown-visibility targets also require a separate explicit public-visibility acknowledgement before the overlay mount and first write. It composes with an installed `atlas` plus an Atlas compile/commit/push helper and, for the one-shot import, an Apple Notes reader skill; it declares no APM dependencies, and those two helpers are not in this catalog.
+
+`docs-versioning` v0.1.0 is the first skill in the `docs-*` documentation strategy
+family. It helps adopt, verify, and operate multi-version Astro/Starlight
+documentation on GitHub Pages.
 
 ## Published marketplace name
 
